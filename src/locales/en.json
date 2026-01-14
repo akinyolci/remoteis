@@ -1,0 +1,273 @@
+{
+    "header": {
+        "howItWorks": "How it Works",
+        "features": "Features",
+        "pricing": "Pricing",
+        "faq": "FAQ",
+        "testimonials": "Reviews",
+        "login": "Log in",
+        "signup": "Sign up"
+    },
+    "hero": {
+        "newBadge": "New: WhatsApp Integration Available",
+        "titleStart": "Stop searching.",
+        "titleMiddle": "Start",
+        "titleEnd": "working.",
+        "subtitle": "We scour hundreds of platforms to find the perfect remote and freelance jobs for you. Delivered instantly to your Inbox and WhatsApp.",
+        "ctaGoogle": "Get Started with Google",
+        "ctaHowItWorks": "How it Works",
+        "noCreditCard": "No credit card required",
+        "freeTrial": "7-day free trial on Pro",
+        "cancelAnytime": "Cancel anytime"
+    },
+    "marquee": {
+        "title": "Trusted by aggravating jobs from top platforms"
+    },
+    "features": {
+        "title": "We Do The Research So You Don't Have To",
+        "subtitle": "We handle the complexity of job searching so you can focus on what matters most.",
+        "getStarted": "Get Started",
+        "items": {
+            "search": {
+                "title": "Effortless Search",
+                "desc": "Select remote jobs from our professionally curated categories."
+            },
+            "filter": {
+                "title": "Only the Good Stuff",
+                "desc": "We've filtered out hundreds of thousands of irrelevant jobs to deliver what you want."
+            },
+            "recommend": {
+                "title": "Stay Ahead of the Game",
+                "desc": "We recommend the best jobs for you based on your unique preferences."
+            }
+        }
+    },
+    "pricing": {
+        "title": "Simple, Transparent Pricing",
+        "subtitle": "Choose the plan that fits your career goals. Cancel anytime.",
+        "popular": "Most Popular",
+        "free": {
+            "name": "Free",
+            "desc": "For casual job seekers",
+            "cta": "Sign Up for Free",
+            "features": [
+                "1 Match Alert per week",
+                "Email notifications",
+                "Access to basic job boards",
+                "Community support"
+            ]
+        },
+        "starter": {
+            "name": "Starter",
+            "desc": "For serious applicants",
+            "cta": "Get Started",
+            "features": [
+                "3 Match Alerts per week",
+                "Email notifications",
+                "Priority AI matching",
+                "Access to all job boards",
+                "Email support"
+            ]
+        },
+        "pro": {
+            "name": "Pro",
+            "desc": "For power users & freelancers",
+            "cta": "Go Pro",
+            "features": [
+                "Daily Match Alerts",
+                "WhatsApp & Email notifications",
+                "Freelance & Contract jobs",
+                "Instant 'Best Match' alerts",
+                "Priority 24/7 support"
+            ]
+        }
+    },
+    "testimonials": {
+        "title": "Loved by Freelancers",
+        "subtitle": "Join thousands of professionals who found their dream job with JobSecret.",
+        "reviews": [
+            {
+                "name": "Sarah Jenkins",
+                "role": "UX Designer",
+                "content": "I was skeptical at first, but JobSecret found me a contract with a top agency within 3 days. The WhatsApp alerts are a game changer."
+            },
+            {
+                "name": "Michael Chen",
+                "role": "Full Stack Developer",
+                "content": "Saved me hours of scrolling through Upwork and LinkedIn. The AI filtering is actually legit and only sends relevant stuff."
+            },
+            {
+                "name": "Elif Yilmaz",
+                "role": "Content Writer",
+                "content": "Finding freelance work has never been easier. It's great that it supports Turkish and scans local jobs too."
+            }
+        ]
+    },
+    "faq": {
+        "title": "Frequently Asked Questions",
+        "subtitle": "Have questions? We're here to help.",
+        "items": [
+            {
+                "q": "How does the AI matching work?",
+                "a": "Our AI scans job descriptions from over 50 platforms and compares them against your profile, skills, and preferences to find matches with a high probability of success."
+            },
+            {
+                "q": "Can I cancel my subscription anytime?",
+                "a": "Yes, absolutely. You can cancel your Pro or Starter subscription at any time from your dashboard. You'll keep access until the end of your billing period."
+            },
+            {
+                "q": "Which platforms do you crawl?",
+                "a": "We aggregate jobs from Upwork, Freelancer, Toptal, LinkedIn, Indeed, Glassdoor, WeWorkRemotely, and many specialized niche boards."
+            },
+            {
+                "q": "How do WhatsApp alerts work?",
+                "a": "Once you enable WhatsApp integration in your settings, we will send you instant messages for 'Best Match' jobs (90%+ match score) so you can apply immediately."
+            },
+            {
+                "q": "Is there a free trial?",
+                "a": "Yes, the Pro plan comes with a 7-day free trial so you can experience the full power of JobSecret before verifying."
+            }
+        ]
+    },
+    "footer": {
+        "desc": "We help you find the best remote and freelance jobs tailored to your skills, delivered directly to you.",
+        "product": "Product",
+        "support": "Support",
+        "followUs": "Follow Us",
+        "helpCenter": "Help Center",
+        "terms": "Terms of Service",
+        "privacy": "Privacy Policy",
+        "contact": "Contact Us",
+        "rights": "All rights reserved.",
+        "madeWith": "Made with ❤️ for Remote Work"
+    },
+    "auth": {
+        "backToHome": "Back to Home",
+        "login": {
+            "title": "Sign in to your account",
+            "google": "Sign in with Google",
+            "emailOr": "Or continue with email",
+            "emailLabel": "Email address",
+            "passwordLabel": "Password",
+            "submit": "Sign in"
+        },
+        "signup": {
+            "title": "Create your account",
+            "google": "Sign up with Google",
+            "emailOr": "Or sign up with email",
+            "firstName": "First Name",
+            "lastName": "Last Name",
+            "emailLabel": "Email address",
+            "passwordLabel": "Password",
+            "submit": "Create Account"
+        }
+    },
+    "onboarding": {
+        "step1": {
+            "title": "How do you want to work?",
+            "subtitle": "What kind of work model are you looking for?",
+            "options": {
+                "remote": "🏠 Remote",
+                "hybrid": "🧩 Hybrid",
+                "onsite": "🏢 On-site",
+                "freelance": "💼 Freelance / Project-based"
+            }
+        },
+        "step2": {
+            "title": "In which areas?",
+            "subtitle": "What fields do you want to get jobs in?",
+            "options": {
+                "developer": "Software / Developer",
+                "design": "Graphic Design",
+                "uiux": "UI / UX",
+                "marketing": "Digital Marketing",
+                "content": "Content / Writing",
+                "video": "Video / Motion",
+                "other": "Other"
+            }
+        },
+        "step3": {
+            "title": "Location Preference",
+            "subtitle": "Is job location important to you?",
+            "options": {
+                "turkey": "Turkey",
+                "global": "Global",
+                "any": "Anywhere"
+            }
+        },
+        "step4": {
+            "title": "Notification Method",
+            "subtitle": "How should we notify you?",
+            "options": {
+                "email": "📧 Email",
+                "whatsapp": "📲 WhatsApp (Recommended)",
+                "both": "Both"
+            }
+        },
+        "step5": {
+            "title": "Contact Information",
+            "subtitle": "Enter your contact info to get matches.",
+            "emailLabel": "Email (required)",
+            "whatsappLabel": "WhatsApp (optional)",
+            "submit": "👉 Create Free Job Alert"
+        },
+        "step6": {
+            "title": "Job alert ready 🎉",
+            "subtitle": "Create an account to activate notifications.",
+            "google": "Continue with Google",
+            "email": "Continue with Email",
+            "recommended": "RECOMMENDED",
+            "whatsappPermission": "I want to receive job notifications via WhatsApp.",
+            "trust": "No credit card needed · No spam · Cancel anytime"
+        },
+        "back": "Back",
+        "next": "Next",
+        "stepIndicator": "Step {{current}} / {{total}}"
+    },
+    "dashboard": {
+        "nav": {
+            "alerts": "Job Alerts",
+            "membership": "Membership",
+            "settings": "Settings",
+            "viewProfile": "View profile"
+        },
+        "home": {
+            "title": "Job Alerts",
+            "subtitle": "We found {{count}} new matches for you today.",
+            "sort": {
+                "best": "Best Match",
+                "newest": "Newest",
+                "highest": "Highest Pay"
+            },
+            "match": "Match",
+            "apply": "Apply Now",
+            "save": "Save"
+        },
+        "membership": {
+            "title": "Membership",
+            "subtitle": "Manage your subscription and billing.",
+            "currentPlan": "Current Plan",
+            "planText": "You are currently on the <1>{{plan}}</1>.",
+            "active": "Active",
+            "renews": "Renews on {{date}}",
+            "upgrade": "Upgrade to Pro",
+            "change": "Change Plan",
+            "danger": "Danger Zone",
+            "dangerText": "Once you cancel your subscription, you will lose access to premium job alerts at the end of your billing period.",
+            "cancel": "Cancel Subscription"
+        },
+        "settings": {
+            "title": "Settings",
+            "subtitle": "Manage your account preferences and integrations.",
+            "notifications": "Notifications",
+            "email": {
+                "title": "Email Notifications",
+                "desc": "Get daily summaries of job matches."
+            },
+            "whatsapp": {
+                "title": "WhatsApp Integration",
+                "desc": "Connect your WhatsApp to receive instant \"Best Match\" alerts."
+            }
+        }
+    }
+}

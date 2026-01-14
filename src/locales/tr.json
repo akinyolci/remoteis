@@ -1,0 +1,347 @@
+{
+    "header": {
+        "howItWorks": "Nasıl Çalışır",
+        "features": "Özellikler",
+        "pricing": "Fiyatlandırma",
+        "faq": "SSS",
+        "testimonials": "Referanslar",
+        "login": "Giriş Yap",
+        "signup": "Kayıt Ol"
+    },
+    "hero": {
+        "newBadge": "Yeni: WhatsApp Entegrasyonu Yayında",
+        "titleStart": "Freelance ve",
+        "titleMiddle": "Remote",
+        "titleEnd": "İş İlanları",
+        "subtitle": "Freelance, uzaktan, hibrit ve ofisten iş ilanlarını yüzlerce platformdan tarıyoruz. Sana uygun fırsatlar yayınlandığında e-posta ve WhatsApp ile anında haberin olsun.",
+        "ctaGoogle": "Ücretsiz iş alarmı oluştur",
+        "ctaHowItWorks": "Nasıl Çalışır",
+        "noCreditCard": "Kredi kartı gerekmez",
+        "freeTrial": "Pro planda 7 gün ücretsiz",
+        "cancelAnytime": "İstediğin zaman iptal et"
+    },
+    "marquee": {
+        "title": "En iyi platformlardan işleri bir araya getiriyoruz"
+    },
+    "features": {
+        "title": "Biz Araştırıyoruz, Sen Vaktini Kendine Ayır",
+        "subtitle": "İş arama sürecinin karmaşıklığını biz üstleniyoruz, böylece sen sadece hayalindeki işe odaklanabiliyorsun.",
+        "getStarted": "Hemen Başla",
+        "items": {
+            "search": {
+                "title": "Zahmetsiz Arama",
+                "desc": "Profesyonelce kürate edilmiş kategorilerimizden sana uygun uzaktan işleri seç."
+            },
+            "filter": {
+                "title": "Sadece İyi Fırsatlar",
+                "desc": "Yüz binlerce ilgisiz ilanı eledik, sana sadece gerçekten istediğin kaliteli fırsatları sunuyoruz."
+            },
+            "recommend": {
+                "title": "Her Zaman Bir Adım Önde",
+                "desc": "Kendi özel tercihlerine göre senin için en iyi işleri anında öneriyoruz."
+            }
+        }
+    },
+    "pricing": {
+        "title": "Basit, Şeffaf Fiyatlandırma",
+        "subtitle": "Kariyer hedeflerinize uygun planı seçin. İstediğiniz zaman iptal edin.",
+        "popular": "En Popüler",
+        "free": {
+            "name": "Ücretsiz",
+            "desc": "İş arayanlar için",
+            "cta": "Ücretsiz Kayıt Ol",
+            "features": [
+                "Haftada 1 Eşleşme Bildirimi",
+                "E-posta bildirimleri",
+                "Temel iş ilanlarına erişim",
+                "Topluluk desteği"
+            ]
+        },
+        "starter": {
+            "name": "Başlangıç",
+            "desc": "Ciddi adaylar için",
+            "cta": "Hemen Başla",
+            "features": [
+                "Haftada 3 Eşleşme Bildirimi",
+                "E-posta bildirimleri",
+                "Öncelikli AI eşleşmesi",
+                "Tüm iş ilanlarına erişim",
+                "E-posta desteği"
+            ]
+        },
+        "pro": {
+            "name": "Pro",
+            "desc": "Freelancerlar ve uzmanlar için",
+            "cta": "Pro'ya Geç",
+            "features": [
+                "Günlük Eşleşme Bildirimleri",
+                "WhatsApp ve E-posta bildirimleri",
+                "Freelance ve Sözleşmeli işler",
+                "Anında 'En İyi Eşleşme' uyarıları",
+                "Öncelikli 7/24 destek"
+            ]
+        }
+    },
+    "testimonials": {
+        "title": "Freelancerlar Bizi Seviyor",
+        "subtitle": "JobSecret ile hayallerindeki işi bulan binlerce profesyonele katılın.",
+        "reviews": [
+            {
+                "name": "Ayşe K.",
+                "role": "UX Tasarımcı",
+                "content": "Başta şüpheliydim ama JobSecret sayesinde 3 gün içinde en iyi ajanslardan biriyle sözleşme imzaladım. WhatsApp uyarıları gerçekten oyun değiştirici."
+            },
+            {
+                "name": "Mehmet D.",
+                "role": "Full Stack Geliştirici",
+                "content": "Beni Upwork ve LinkedIn'de saatlerce gezinmekten kurtardı. AI filtresi gerçekten işe yarıyor ve sadece alakalı şeyleri gönderiyor."
+            },
+            {
+                "name": "Elif Y.",
+                "role": "İçerik Yazarı",
+                "content": "Freelance iş bulmak hiç bu kadar kolay olmamıştı. Türkçe destekli olması ve yerel işleri de taraması harika."
+            }
+        ]
+    },
+    "faq": {
+        "title": "remoteis.co – Freelance & Remote İşler Hakkında Sıkça Sorulan Sorular",
+        "subtitle": "Sorularınız mı var? Yardımcı olmak için buradayız.",
+        "items": [
+            {
+                "q": "remoteis.co nedir?",
+                "a": "remoteis.co, freelance ve remote iş ilanlarını yüzlerce farklı platformdan otomatik olarak tarayan ve size e-posta ve WhatsApp üzerinden anlık bildirimler gönderen bir iş takip platformudur. Amaç, iş arama sürecini hızlandırmak ve fırsatları kaçırmamanızı sağlamaktır."
+            },
+            {
+                "q": "Freelance ne demek?",
+                "a": "Freelance, bir şirkete bağlı olmadan, proje bazlı veya saatlik çalışan kişileri ifade eder. Freelance çalışanlar genellikle online veya remote (uzaktan) çalışır ve aynı anda birden fazla müşteriyle iş yapabilir."
+            },
+            {
+                "q": "remoteis.co freelance iş ilanlarını nereden buluyor?",
+                "a": "remoteis.co; freelance iş siteleri, şirket kariyer sayfaları, remote iş platformları ve global ilan kaynaklarını sürekli tarar. Türkiye ve yurtdışı freelance iş ilanları tek bir yerde toplanır."
+            },
+            {
+                "q": "Home office iş ilanlarını nasıl takip edebilirim?",
+                "a": "remoteis.co’da ilgi alanlarınızı (ör. grafik tasarım, yazılım, içerik yazarlığı) seçerek home office freelance iş ilanları için alarm oluşturabilirsiniz. Yeni ilan çıktığında e-posta veya WhatsApp bildirimi alırsınız."
+            },
+            {
+                "q": "Online freelance iş ilanları için remoteis.co kullanmanın avantajı nedir?",
+                "a": "remoteis.co sayesinde:\n\n• Yüzlerce siteyi tek tek gezmek zorunda kalmazsınız\n• Online freelance iş ilanları anında size ulaşır\n• Zaman kaybetmeden başvuru yapabilirsiniz\n• Freelance ve remote iş fırsatlarını kaçırmazsınız"
+            },
+            {
+                "q": "Türkiye freelance iş ilanları remoteis.co’da var mı?",
+                "a": "Evet. remoteis.co, Türkiye freelance iş ilanları başta olmak üzere İstanbul freelance iş ilanlarını ve uzaktan çalışılabilen pozisyonları sürekli günceller."
+            },
+            {
+                "q": "Yurtdışı freelance iş ilanları için remoteis.co kullanılabilir mi?",
+                "a": "Kesinlikle. remoteis.co, yurtdışı freelance iş ilanları ve global remote job fırsatlarını da tarar. Dövizle freelance çalışmak isteyenler için idealdir."
+            },
+            {
+                "q": "Freelance iş ilanları İstanbul için filtreleme yapabilir miyim?",
+                "a": "Evet. remoteis.co üzerinden freelance iş ilanları İstanbul, Türkiye geneli veya tamamen remote olacak şekilde filtreleme yapabilirsiniz."
+            },
+            {
+                "q": "Freelance grafik tasarım iş ilanları bulunur mu?",
+                "a": "remoteis.co, freelance grafik tasarım iş ilanları, UI/UX, logo tasarım, sosyal medya tasarımı ve benzeri yaratıcı pozisyonları özel olarak tarar ve size bildirim gönderir."
+            },
+            {
+                "q": "remoteis.co WhatsApp bildirimleri nasıl çalışır?",
+                "a": "Belirlediğiniz kriterlere uygun yeni freelance veya remote iş ilanı yayınlandığında, remoteis.co size WhatsApp mesajı veya e-posta ile otomatik uyarı gönderir."
+            },
+            {
+                "q": "remoteis.co ücretli mi?",
+                "a": "remoteis.co, temel iş takibi özelliklerini ücretsiz sunar. Gelişmiş filtreleme, daha sık tarama ve WhatsApp bildirimleri gibi özellikler premium planlarla kullanılabilir."
+            },
+            {
+                "q": "Freelance çalışmaya yeni başlayanlar remoteis.co’dan faydalanabilir mi?",
+                "a": "Evet. remoteis.co, freelance kariyerine yeni başlayanlar için özellikle faydalıdır. Güncel online freelance iş ilanlarını tek ekranda görerek daha hızlı deneyim kazanabilirsiniz."
+            },
+            {
+                "q": "remoteis.co güvenli mi?",
+                "a": "remoteis.co yalnızca iş ilanlarını listeler ve sizi doğrudan ilan kaynağına yönlendirir. Kullanıcı verileri gizlilik politikası kapsamında korunur."
+            },
+            {
+                "q": "remoteis.co kimler için uygundur?",
+                "a": "remoteis.co özellikle:\n\n• Freelance çalışanlar\n• Remote iş arayanlar\n• Dijital nomad’lar\n• Yazılımcılar, grafik tasarımcılar, pazarlamacılar, özel ders verenler\n• Yurtdışı freelance iş ilanları arayanlar\n\niçin uygundur."
+            },
+            {
+                "q": "Uzaktan iş ilanları nasıl bulunur?",
+                "a": "Uzaktan iş ilanları; freelance ve remote çalışmaya uygun pozisyonların yayınlandığı birçok farklı platformda yer alır. Ancak bu ilanları tek tek takip etmek zaman alır ve çoğu fırsat kısa sürede kapanır. remoteis.co, uzaktan iş ilanlarını yüzlerce platformdan otomatik olarak tarar ve kriterlerinize uygun yeni ilanlar yayınlandığında sizi e-posta veya WhatsApp bildirimi ile anında haberdar eder. Böylece remote iş fırsatlarını kaçırmadan hızlıca başvuru yapabilirsiniz."
+            },
+            {
+                "q": "Çağrı merkezi iş ilanları nasıl bulunur?",
+                "a": "Çağrı merkezi iş ilanları; uzaktan (remote), hibrit veya ofisten çalışma seçenekleriyle birçok farklı platformda yayınlanır. Ancak bu ilanlar genellikle kısa sürede başvuruya kapanır. remoteis.co, çağrı merkezi iş ilanlarını yüzlerce platformdan otomatik olarak tarar ve kriterlerine uygun yeni ilanlar yayınlandığında seni e-posta veya WhatsApp bildirimi ile anında haberdar eder. Böylece çağrı merkezi iş fırsatlarını kaçırmadan hızlıca başvuru yapabilirsin."
+            },
+            {
+                "q": "Online iş ilanları nasıl bulunur?",
+                "a": "Online iş ilanları; uzaktan, freelance, hibrit veya proje bazlı çalışmaya uygun pozisyonların yayınlandığı birçok farklı platformda yer alır. Ancak bu ilanları manuel olarak takip etmek zaman alıcıdır ve fırsatlar hızlıca kapanabilir. remoteis.co, online iş ilanlarını yüzlerce kaynaktan otomatik olarak tarar ve sana uygun yeni ilanlar yayınlandığında e-posta veya WhatsApp bildirimi ile anında haber verir. Böylece online iş fırsatlarını kaçırmadan hızlıca başvuru yapabilirsin."
+            },
+            {
+                "q": "Evden çalışma iş ilanları nasıl bulunur?",
+                "a": "Evden çalışma iş ilanları; uzaktan, online, freelance veya hibrit çalışmaya uygun pozisyonların farklı platformlarda yayınlanmasıyla ortaya çıkar. Ancak bu ilanları tek tek takip etmek zaman alıcıdır ve birçok fırsat kısa sürede kapanır. remoteis.co, evden çalışma iş ilanlarını yüzlerce kaynaktan otomatik olarak tarar ve sana uygun yeni ilanlar yayınlandığında e-posta veya WhatsApp bildirimi ile anında haber verir. Böylece evden çalışma fırsatlarını kaçırmadan hızlıca başvuru yapabilirsin."
+            }
+        ]
+    },
+    "footer": {
+        "desc": "Freelance, uzaktan, hibrit ve ofisten iş ilanlarını yüzlerce platformdan tarıyoruz. Sana uygun fırsatlar yayınlandığında e-posta ve WhatsApp ile anında haberin olsun.",
+        "product": "Ürün",
+        "support": "Destek",
+        "followUs": "Bizi Takip Edin",
+        "helpCenter": "Yardım Merkezi",
+        "terms": "Kullanım Koşulları",
+        "privacy": "Gizlilik Politikası",
+        "contact": "İletişim",
+        "rights": "Tüm hakları saklıdır.",
+        "madeWith": "Uzaktan Çalışma için ❤️ ile yapıldı"
+    },
+    "pages": {
+        "support": {
+            "title": "Destek",
+            "content": "Size nasıl yardımcı olabiliriz? Ekibimiz sorularınızı yanıtlamak için hazır."
+        },
+        "helpCenter": {
+            "title": "Yardım Merkezi",
+            "content": "Sıkça sorulan sorular, kullanım rehberleri ve daha fazlası."
+        },
+        "terms": {
+            "title": "Kullanım Koşulları",
+            "content": "Bu kullanım koşulları..."
+        },
+        "privacy": {
+            "title": "Gizlilik Politikası",
+            "content": "Gizliliğiniz bizim için önemlidir..."
+        },
+        "contact": {
+            "title": "İletişim",
+            "content": "Bize dilediğiniz zaman ulaşabilirsiniz."
+        }
+    },
+    "auth": {
+        "backToHome": "Ana Sayfaya Dön",
+        "login": {
+            "title": "Hesabınıza giriş yapın",
+            "google": "Google ile giriş yap",
+            "emailOr": "veya e-posta ile devam et",
+            "emailLabel": "E-posta adresi",
+            "passwordLabel": "Şifre",
+            "submit": "Giriş Yap"
+        },
+        "signup": {
+            "title": "Hesabınızı oluşturun",
+            "google": "Google ile kayıt ol",
+            "emailOr": "veya e-posta ile kayıt ol",
+            "firstName": "Ad",
+            "lastName": "Soyad",
+            "emailLabel": "E-posta adresi",
+            "passwordLabel": "Şifre",
+            "submit": "Hesap Oluştur"
+        }
+    },
+    "onboarding": {
+        "step1": {
+            "title": "Nasıl çalışmak istiyorsun?",
+            "subtitle": "Hangi çalışma modelindeki işleri arıyorsun?",
+            "options": {
+                "remote": "🏠 Uzaktan (Remote)",
+                "hybrid": "🧩 Hibrit",
+                "onsite": "🏢 Ofisten (On-site)",
+                "freelance": "💼 Freelance / Proje bazlı"
+            }
+        },
+        "step2": {
+            "title": "Hangi alanlarda?",
+            "subtitle": "Hangi alanlarda iş almak istiyorsun?",
+            "options": {
+                "developer": "Yazılım / Developer",
+                "design": "Grafik Tasarım",
+                "uiux": "UI / UX",
+                "marketing": "Dijital Pazarlama",
+                "content": "İçerik / Metin",
+                "video": "Video / Motion",
+                "other": "Diğer"
+            }
+        },
+        "step3": {
+            "title": "Lokasyon tercihi",
+            "subtitle": "İşlerin konumu senin için önemli mi?",
+            "options": {
+                "turkey": "Türkiye",
+                "global": "Yurtdışı",
+                "any": "Fark etmez"
+            }
+        },
+        "step4": {
+            "title": "Bildirim yöntemi",
+            "subtitle": "Sana nasıl haber verelim?",
+            "options": {
+                "email": "📧 E-posta",
+                "whatsapp": "📲 WhatsApp (Önerilen)",
+                "both": "İkisi de"
+            }
+        },
+        "step5": {
+            "title": "İletişim bilgisi",
+            "subtitle": "Eşleşmeleri almak için iletişim bilgilerini gir.",
+            "emailLabel": "E-posta (zorunlu)",
+            "whatsappLabel": "WhatsApp (opsiyonel)",
+            "submit": "👉 Ücretsiz iş alarmı oluştur"
+        },
+        "step6": {
+            "title": "İş alarmın hazır 🎉",
+            "subtitle": "Bildirimleri aktif etmek için hesabını oluştur.",
+            "google": "Google ile devam et",
+            "email": "Email ile devam et",
+            "recommended": "ÖNERİLEN",
+            "whatsappPermission": "WhatsApp üzerinden iş bildirimleri almak istiyorum.",
+            "trust": "Kredi kartı gerekmez · Spam yok · İstediğin zaman iptal"
+        },
+        "back": "Geri",
+        "next": "Devam Et",
+        "stepIndicator": "Adım {{current}} / {{total}}"
+    },
+    "dashboard": {
+        "nav": {
+            "alerts": "İş Alarmları",
+            "membership": "Üyelik",
+            "settings": "Ayarlar",
+            "viewProfile": "Profili görüntüle"
+        },
+        "home": {
+            "title": "İş Alarmları",
+            "subtitle": "Bugün sizin için {{count}} yeni eşleşme bulduk.",
+            "sort": {
+                "best": "En İyi Eşleşme",
+                "newest": "En Yeni",
+                "highest": "En Yüksek Maaş"
+            },
+            "match": "Eşleşme",
+            "apply": "Başvur",
+            "save": "Kaydet"
+        },
+        "membership": {
+            "title": "Üyelik",
+            "subtitle": "Aboneliğinizi ve faturalarınızı yönetin.",
+            "currentPlan": "Mevcut Plan",
+            "planText": "Şu anda <1>{{plan}}</1> kullanıyorsunuz.",
+            "active": "Aktif",
+            "renews": "{{date}} tarihinde yenilenir",
+            "upgrade": "Pro'ya Yükselt",
+            "change": "Planı Değiştir",
+            "danger": "Tehlike Bölgesi",
+            "dangerText": "Aboneliğinizi iptal ettiğinizde, fatura döneminizin sonunda premium iş alarmlarına erişiminizi kaybedersiniz.",
+            "cancel": "Aboneliği İptal Et"
+        },
+        "settings": {
+            "title": "Ayarlar",
+            "subtitle": "Hesap tercihlerinizi ve entegrasyonlarınızı yönetin.",
+            "notifications": "Bildirimler",
+            "email": {
+                "title": "E-posta Bildirimleri",
+                "desc": "İş eşleşmelerinin günlük özetlerini alın."
+            },
+            "whatsapp": {
+                "title": "WhatsApp Entegrasyonu",
+                "desc": "Anında \"En İyi Eşleşme\" uyarıları almak için WhatsApp'ınızı bağlayın."
+            }
+        }
+    }
+}
